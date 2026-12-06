@@ -1,0 +1,11 @@
+build/stage/
+build/tile/classes/
+build/tile/dex/
+build/tile/*.apk
+!build/tile/base.apk
+build/tile/classes.txt
+build/tile/sources.txt
+.devtmp/
+review/
+shot*.png
+*.log

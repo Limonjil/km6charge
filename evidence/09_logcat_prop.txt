@@ -1,0 +1,2 @@
+===
+-rw-rw-rw- 1 system system u:object_r:sysfs_chgspeed_ctl_file:s0  4096 2026-11-10 09:10 /sys/devices/platform/charger/chgspeed_ctl

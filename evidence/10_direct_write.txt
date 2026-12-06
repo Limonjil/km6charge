@@ -1,0 +1,8 @@
+[11776.848276] chgspeed_ctl_show:is_fast_chr:0, speed_owner:0, chg_speed:2
+[12115.298379] chgspeed_ctl_show:is_fast_chr:0, speed_owner:0, chg_speed:2
+[12121.693568] chgspeed_ctl_show:is_fast_chr:0, speed_owner:0, chg_speed:2
+[12125.915250] chgspeed_ctl_show:is_fast_chr:0, speed_owner:0, chg_speed:2
+===DIRECT_WRITE===
+write-ok
+0:3
+0:3

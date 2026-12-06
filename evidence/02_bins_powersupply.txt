@@ -1,0 +1,16 @@
+ls: /vendor/bin/smartcharging: Permission denied
+ls: /system/bin/smartcharging: No such file or directory
+ls: /vendor/bin/vendor.hardware.trancharge-service: No such file or directory
+--- init rc for smartcharging ---
+/vendor/etc/init/smartcharging_init.rc:1:service smartcharging /vendor/bin/smartcharging
+--- power_supply ---
+battery
+charger
+mtk-gauge
+mtk-master-charger
+mtk-mst-div-chg
+mtk-slave-charger
+mtk-slv-div-chg
+mtk_charger_type
+tran-auto-test
+usb_switch

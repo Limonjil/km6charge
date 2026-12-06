@@ -1,0 +1,6 @@
+id=km6charge
+name=KM6 charging modes (Tecno KM6 / MediaTek GSI A15)
+version=v0.1.0
+versionCode=1
+author=Limonjil
+description=Restores the stock three charging modes (super fast / smart / low temperature) on GSIs for this device by writing only /sys/devices/platform/charger/chgspeed_ctl. Does not raise any current or voltage limit and does not touch JEITA or thermal protection; the driver keeps its own caps. Switch: the QS tile (dist/km6charge-tile.apk, needs no root: it drops a file the daemon picks up in ~2 s), the manager Action button, or a root shell: `su -c 'settings put system tran_charge_mode 1|2|3'` (1 super fast, 2 smart, 3 low temp) -- the daemon re-reads that key within a minute. Above 45.0 C it holds level 3 and returns to your choice at 42.0 C. Magisk, KernelSU and APatch install it; the sysfs write is only tested under Magisk. Uninstall writes 0:2 (stock auto) back, removes its state and leaves the key (uninstall runs before the settings service is up).

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.km6.charge"
+    android:versionCode="1"
+    android:versionName="0.1.0">
+
+    <application
+        android:label="Зарядка"
+        android:icon="@drawable/ic_charge">
+        <service
+            android:name=".ChargeTile"
+            android:label="Зарядка"
+            android:icon="@drawable/ic_charge"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+    </application>
+</manifest>

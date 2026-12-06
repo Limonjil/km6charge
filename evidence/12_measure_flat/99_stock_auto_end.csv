@@ -1,0 +1,4 @@
+ts,speed_ctl,fast_chg,ibat_ua,vbat_uv,temp,status,soc,sc_ibat,enable_sc
+1794308356,0:2,0,5820400,4480000,360,Charging,61,2000,0
+1794308358,0:2,0,5730400,4475000,365,Charging,61,2000,0
+1794308360,0:2,0,5532800,4466000,369,Charging,61,2000,0

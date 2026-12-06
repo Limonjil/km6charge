@@ -1,0 +1,191 @@
+--- ps ---
+root           195     2          0      0 0                   0 I [tran_fp_wq]
+root           250     2          0      0 0                   0 S [charger_thread]
+root           253     2          0      0 0                   0 S [battery_thread]
+root           368     2          0      0 0                   0 I [tran_scp_aee_wq]
+system         528     1   10910120   3852 0                   0 S vendor.hardware.trancharge-service
+root           535     2          0      0 0                   0 I [tran_perf_monit]
+root           542     2          0      0 0                   0 S [transceiver]
+root           543     2          0      0 0                   0 I [charger_wq]
+root           591     2          0      0 0                   0 I [tran_resume_wq]
+root           606     2          0      0 0                   0 D [tran_mm_collect]
+system         627     1   10844672   3060 0                   0 S vendor.mediatek.hardware.tranHwInfo@1.0-service
+system         628     1   10803324   2936 0                   0 S vendor.transsion.hardware.trancam.trancamserver@1.0-service
+root          1202     2          0      0 0                   0 I [tran_resume_wq]
+system        1485     1   10900728   4628 0                   0 S vendor.hardware.trantp-service
+system        1492     1   10928684   4728 0                   0 S vendor.transsion.hardware.security.deviceauthen@2.0-service
+system        1493     1   10877580   4756 0                   0 S vendor.transsion.hardware.security.rpmbservice@1.0-service
+system        1495     1   10906080   4524 0                   0 S vendor.transsion.hardware.security.trancriticalparavfy@1.0-service
+system        1496     1   11003584   5644 0                   0 S vendor.transsion.hardware.tranfacaidl-service
+system        1527     1   10803120   4048 0                   0 S smartcharging
+system        1589     1   10840976   4376 0                   0 S trandatacenter
+system        1590     1   10911036   4088 0                   0 S tranlog
+system        1591     1   10929092   4304 0                   0 S tranlogconfig
+system        1681     1   10955468   5084 0                   0 S tranradionet
+root          1682     1   10950356   4952 0                   0 S vendor.transsion.performance.sched@1.0-service
+system        1849     1   10899168   4744 0                   0 S vendor.transsion.hardware.security.hap@1.0-service
+system        4350  1419   16938652 105536 0                   0 S com.android.localtransport
+--- services ---
+58	battery: []
+59	batteryproperties: [android.os.IBatteryPropertiesRegistrar]
+60	batterystats: [com.android.internal.app.IBatteryStats]
+253	transparency: [com.android.internal.os.IBinaryTransparencyService]
+262	vendor.hardware.trancharge.ITranCharge/default: [vendor.hardware.trancharge.ITranCharge]
+263	vendor.hardware.trantp.ITrantp/default: [vendor.hardware.trantp.ITrantp]
+264	vendor.transsion.hardware.tranfacaidl.ITranfacAidl/default: [vendor.transsion.hardware.tranfacaidl.ITranfacAidl]
+265	vendor.transsion.hardware.trannet.ITranNet/default: []
+266	vendor.transsion.hardware.tranradio.ITranRadio/default: []
+--- vhw ---
+-????????? ? ?    ?           ?                ? trandatacenter
+-????????? ? ?    ?           ?                ? tranradionet
+-????????? ? ?    ?           ?                ? vendor.hardware.trancharge-service
+-????????? ? ?    ?           ?                ? vendor.hardware.trantp-service
+-????????? ? ?    ?           ?                ? vendor.mediatek.hardware.tranHwInfo@1.0-service
+-????????? ? ?    ?           ?                ? vendor.transsion.hardware.security.deviceauthen@2.0-service
+-????????? ? ?    ?           ?                ? vendor.transsion.hardware.security.hap@1.0-service
+-????????? ? ?    ?           ?                ? vendor.transsion.hardware.security.rpmbservice@1.0-service
+-????????? ? ?    ?           ?                ? vendor.transsion.hardware.security.trancriticalparavfy@1.0-service
+-????????? ? ?    ?           ?                ? vendor.transsion.hardware.trancam.trancamserver@1.0-service
+-????????? ? ?    ?           ?                ? vendor.transsion.hardware.tranfacaidl-service
+-????????? ? ?    ?           ?                ? vendor.transsion.performance.sched@1.0-service
+--- vendor/lib64 ---
+TranCaptureFilter.so
+libCamera_gc13a0ffmipiraw_Video_1080P_30fpsTtransition1.so
+libCamera_gc13a0ffmipiraw_Video_1080P_60fps_Transition1.so
+libCamera_gc13a0ffmipiraw_Video_2k_Transition1.so
+libCamera_gc13a0ffmipiraw_Video_720P_30fps_Transition1.so
+libCamera_pblcgc13a0ffmipiraw_Video_1080P_30fpsTtransition1.so
+libCamera_pblcgc13a0ffmipiraw_Video_1080P_60fps_Transition1.so
+libCamera_pblcgc13a0ffmipiraw_Video_2k_Transition1.so
+libCamera_pblcgc13a0ffmipiraw_Video_720P_30fps_Transition1.so
+libCamera_pbrogc13a0ffmipiraw_Video_1080P_30fpsTtransition1.so
+libCamera_pbrogc13a0ffmipiraw_Video_1080P_60fps_Transition1.so
+libCamera_pbrogc13a0ffmipiraw_Video_2k_Transition1.so
+libCamera_pbrogc13a0ffmipiraw_Video_720P_30fps_Transition1.so
+libTranANCSingleBlur.so
+libTranASD.so
+libTranArcLowLight.so
+libTranArcPDC.so
+libTranAutoColorLevel.so
+libTranBefMakeup.so
+libTranCmd.so
+libTranColorEffectEngine.so
+libTranColorEnhance.so
+libTranDenoise.so
+libTranExtImgProc.so
+libTranExtImgThread.so
+libTranEyeDetect.so
+libTranGenderDetect.so
+libTranGoldWaterMark.so
+libTranHdrChecker.so
+libTranHumanLight.so
+libTranITDFaceBeauty.so
+libTranMagicSky.so
+libTranPlatHW.so
+libTranPortraitConvertor.so
+libTranPortraitEnhance.so
+libTranSTPRRepair.so
+libTranSlimBody.so
+libTranSmartDetection.so
+libTranStarburstEngine.so
+libTranSuperResolution.so
+libTranTetrasMoment.so
+libTranVideoSupeNightYuv.so
+libTran_Log.so
+libTran_mtkPowerAPI.so
+libTranfacFunction.so
+libTranfacOverlay.so
+libTranfacUtils.so
+libTransNS.so
+libTransSched.so
+libcam3_tranelapsedtime.so
+libcam3_tranpriorityctrl.so
+libcam3_transerverengine.so
+libcam3_tranwatchdogmonitor.so
+libcam_tranvipscheduler.so
+libhidltransport.so
+libmtkcam_tranjpegr.so
+libsmartcharging.so
+libtranDatacenter.so
+libtran_sensorhub_oismgr.so
+libtrancamJsonConvertor.so
+libtrancam_filelockmgr.so
+libtrancrypto.so
+libtranlog.so
+libtranradionet_mtk.so
+libtranslator_mapi_v3.0.so
+libtranslator_mdmi_v2.8.2.so
+libtranslator_utils.so
+libtranssion_bodybeauty.so
+libtranssion_cal.so
+libtranssion_forkexecwrap.so
+vendor.mediatek.hardware.tranHwInfo@1.0.so
+vendor.transsion.hardware.security.deviceauthen@2.0.so
+vendor.transsion.hardware.security.hap@1.0.so
+vendor.transsion.hardware.security.rpmbservice@1.0.so
+vendor.transsion.hardware.security.trancriticalparavfy@1.0.so
+vendor.transsion.hardware.tne.tneengine@1.0.so
+vendor.transsion.hardware.trancam.trancamserver@1.0.so
+vendor.transsion.hardware.trandatacenter@1.0.so
+vendor.transsion.hardware.tranfacaidl-V1-ndk_platform.so
+vendor.transsion.hardware.tranlog@1.0.so
+vendor.transsion.hardware.tranlogconfig@1.0.so
+vendor.transsion.hardware.trannet-V1-ndk_platform.so
+vendor.transsion.hardware.tranradio-V1-ndk_platform.so
+vendor.transsion.hardware.transtorage.storage@1.0.so
+vendor.transsion.hardware.wifi.hostapd@1.0.so
+vendor.transsion.hardware.wifi.station@1.0.so
+vendor.transsion.performance.sched@1.0.so
+--- props ---
+[debug.sf.enable_transaction_tracing]: [false]
+[debug.tracing.battery_status]: [2]
+[init.svc.chg_sence]: [stopped]
+[init.svc.smartcharging]: [running]
+[init.svc.tran_tinymix]: [stopped]
+[init.svc.trancriticalparavfy_service]: [running]
+[init.svc.tranlog]: [running]
+[init.svc.transtorage]: [running]
+[init.svc.vendor.tranlogconfig]: [running]
+[persist.vendor.tran_nfc_chip_manufacturer]: [slm]
+[ro.boot.tran.lcmepc.params]: [205735333650323131364230353038000000]
+[ro.product.tran.version.release]: [KM6-15.1.2.195(BASE001PF001AZ)]
+[ro.tran.bom]: [KM6_H8923_AG]
+[ro.vendor.bttrancall_audio.support]: [1]
+[ro.vendor.camera_tran_hal_server_support]: [1]
+[ro.vendor.mtk_fast_charging_support]: [1]
+[ro.vendor.pq.mtk_video_transition]: [0]
+[ro.vendor.pq.tran_disp_ccm_cali_support]: [1]
+[ro.vendor.pq.tran_disp_ccm_preheat_support]: [0]
+[ro.vendor.pq.tran_disp_lcm_code_check_mask]: [32]
+[ro.vendor.pq.tran_disp_lcm_code_check_mask2]: [96]
+[ro.vendor.pq.tran_disp_lcm_code_length]: [36]
+[ro.vendor.pq.tran_disp_lcm_code_support]: [1]
+[ro.vendor.pq.tran_disp_lcm_number]: [2]
+[ro.vendor.tran.als.screenrgb.check]: [1]
+[ro.vendor.tran.alscali.ml]: [1]
+[ro.vendor.tran.alscali.ml.algotype]: [Cutout]
+[ro.vendor.tran.alscali.ml.screentype]: [UnderScreen]
+[ro.vendor.tran.alscali.ml.vendortype]: [Eminent]
+[ro.vendor.tran.alscali.ml.version]: [V1_0_0]
+[ro.vendor.tran.alscali.readnv.version]: [3]
+[ro.vendor.tran.anti.crack.p7.support]: [1]
+[ro.vendor.tran.flash_mode]: [1]
+[ro.vendor.tran.freeze.detect.support]: [1]
+[ro.vendor.tran.hbm.thermal-patch]: [/devices/platform/thermal-ntc1]
+[ro.vendor.tran.hbm.thermal.temp.clr]: [42000]
+[ro.vendor.tran.hbm.thermal.temp.trig]: [44000]
+[ro.vendor.tran.keystoredb.protect.support]: [1]
+[ro.vendor.tran.rpmb.factory.enable.support]: [1]
+[ro.vendor.tran.rpmb.support]: [1]
+[ro.vendor.trancare.support]: [1]
+[ro.vendor.trancare.uxdetector]: [1]
+[ro.vendor.trancare.uxdetectorrest]: [1]
+[ro.vendor.transched.support]: [1]
+[ro.vendor.transsion.backlight_12bit]: [1]
+[ro.vendor.transsion.backlight_hal.optimization]: [1]
+[sys.fuse.transcode_enabled]: [true]
+[vendor.debug.trancam.jpegnum]: [18]
+[vendor.debug.trancam.lowmem.jpegnum]: [12]
+[vendor.debug.trancam.max.jpeg]: [11]
+[vendor.debug.trancam.preview.opt]: [1]
+[vendor.debug.trancam.vipscheduler]: [1]

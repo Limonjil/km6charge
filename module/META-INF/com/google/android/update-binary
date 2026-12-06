@@ -1,0 +1,10 @@
+#!/sbin/sh
+# Minimal Magisk/KernelSU/APatch installer: let Magisk's own install_module do the work.
+umask 022
+OUTFD=$2
+ZIPFILE=$3
+[ -z "$ZIPFILE" ] && ZIPFILE=$1
+[ -f /data/adb/magisk/util_functions.sh ] || { echo "! Magisk util_functions.sh not found"; exit 1; }
+. /data/adb/magisk/util_functions.sh
+install_module
+exit 0

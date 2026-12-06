@@ -1,0 +1,17 @@
+L3:
+chgspeed_ctl=0:3 enable_sc=0 sc_ibat_limit=2000 sc_tuisoc=80 Charging_mode=normal fast_chg_indicator=0 sw_jeita=1 Thermal_throttle=0 input_current=-1 ibus=455400 ibat=3884000 temp=261
+L1:
+chgspeed_ctl=0:1 enable_sc=0 sc_ibat_limit=2000 sc_tuisoc=80 Charging_mode=normal fast_chg_indicator=0 sw_jeita=1 Thermal_throttle=0 input_current=-1 ibus=449200 ibat=3884000 temp=261
+L2:
+chgspeed_ctl=0:2 enable_sc=0 sc_ibat_limit=2000 sc_tuisoc=80 Charging_mode=normal fast_chg_indicator=0 sw_jeita=1 Thermal_throttle=0 input_current=-1 ibus=454600 ibat=3885000 temp=261
+RESTORE0:2:
+chgspeed_ctl=0:2 enable_sc=0 sc_ibat_limit=2000 sc_tuisoc=80 Charging_mode=normal fast_chg_indicator=0 sw_jeita=1 Thermal_throttle=0 input_current=-1 ibus=466800 ibat=3885000 temp=261
+===DMESG===
+[12224.426552] chgspeed_ctl_store:info->speed_owner:1, info->chg_speed:2
+[12224.426570] chgspeed_ctl_store:info->speed_owner_old:1, info->chg_speed_old:2
+[12224.426862] chgspeed_ctl_store:project_power=45,rfc_cap=0,pps_cap=0
+[12227.480086] chgspeed_ctl_show:is_fast_chr:0, speed_owner:0, chg_speed:2
+[12228.030283] chgspeed_ctl_store:info->speed_owner:0, info->chg_speed:2
+[12228.030301] chgspeed_ctl_store:info->speed_owner_old:1, info->chg_speed_old:2
+[12228.030596] chgspeed_ctl_store:project_power=45,rfc_cap=0,pps_cap=0
+[12229.078089] chgspeed_ctl_show:is_fast_chr:0, speed_owner:0, chg_speed:2
